@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25323050.svg)](https://doi.org/10.5281/zenodo.25323050)
+
 # goldbach-anderson-lean
 
 Formalización en Lean 4 (Mathlib) de Ibar Federico Anderson.
