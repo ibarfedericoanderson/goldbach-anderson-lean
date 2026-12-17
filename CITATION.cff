@@ -1,10 +1,14 @@
 cff-version: 1.2.0
-message: "Si usa este material, por favor cítelo."
 title: "goldbach-anderson-lean: formalización en Lean 4"
+message: "Si usa este material, por favor cítelo."
 type: software
 authors:
-  - family-names: "Anderson"
-    given-names: "Ibar Federico"
-version: "1.0.0"
+  - family-names: Anderson
+    given-names: Ibar Federico
+    orcid: "https://orcid.org/0000-0002-9732-3660"
+    affiliation: "Universidad Nacional de La Plata"
+version: v1.0.1
+doi: 10.5281/zenodo.25323050
 date-released: "2026-12-17"
+repository-code: "https://github.com/ibarfedericoanderson/goldbach-anderson-lean"
 license: MIT
