@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Si usa este material, por favor cítelo."
+title: "goldbach-anderson-lean: formalización en Lean 4"
+type: software
+authors:
+  - family-names: "Anderson"
+    given-names: "Ibar Federico"
+version: "1.0.0"
+date-released: "2026-12-17"
+license: MIT
