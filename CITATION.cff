@@ -7,8 +7,8 @@ authors:
     given-names: Ibar Federico
     orcid: "https://orcid.org/0000-0002-9732-3660"
     affiliation: "Universidad Nacional de La Plata"
-version: v1.0.1
+version: v1.1.0
 doi: 10.5281/zenodo.25323050
-date-released: "2026-12-17"
+date-released: "2026-12-20"
 repository-code: "https://github.com/ibarfedericoanderson/goldbach-anderson-lean"
 license: MIT
