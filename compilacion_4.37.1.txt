@@ -1,0 +1,168 @@
+Goldbach_Unificado_Lean.lean - log de compilacion
+Entorno: live.lean-lang.org, Stable Release (Lean 4.37.1 con Mathlib, cslib)
+Fecha: 20/12/2026
+Archivo: 2564 lineas, SHA-256 0d082382a6f3810468d1db616c8bad913773782ca71df3ae56c3d48e7dd8cba2
+Resultado: 152 mensajes, sin errores; todo depende a lo sumo de propext, Classical.choice, Quot.sound.
+Salida (panel "All Messages"):
+------------------------------------------------------------
+No info found.
+'GoldbachAnderson.sameResidue_trans' does not depend on any axioms
+'GoldbachAnderson.odd_prime_not_dvd_pow_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAnderson.prime_not_dvd_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAnderson.coprime_pow_two_of_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAnderson.restrictedGoldbach_implies_goldbach' depends on axioms: [propext]
+'GoldbachAnderson.anchoring_iff_restrictedTernary' depends on axioms: [propext]
+'GoldbachAnderson.goldbach_lower_bound' depends on axioms: [propext]
+'GoldbachAnderson.ternary_lower_bound' depends on axioms: [propext]
+'GoldbachAnderson.quaternary_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAnderson.mem_restrictedRep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAnderson.goldbach_iff_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAnderson.restricted_iff_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAnderson.positive_goldbach_count_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAnderson.goldbachCount_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAnderson.restrictedCount_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAnderson.restricted_count_le_unrestricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAnderson.goldbach_count_le_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAnderson.restricted_count_residue_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAnderson.goldbachRep_involution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAnderson.additiveRichness_le_goldbachCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAnderson.goldbachCount_le_two_mul_richness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAnderson.localObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAnderson.restrictedRep_subset_singleton_under_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAnderson.restrictedCount_le_one_under_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAnderson.restrictedCount_eq_zero_under_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAnderson.restrictedCount_eq_one_under_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAnderson.noObstruction_pow_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAnderson.pow_two_no_local_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAnderson.restrictedWeightedSum_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAnderson.restrictedWeightedSum_pos_of_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAnderson.restrictedWeightedSum_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAnderson.restrictedWeightedSum_pos_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAnderson.ternaryWeightedSum_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAnderson.ternaryWeightedSum_pos_of_anchoring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAnderson.anchoring_of_ternaryWeightedSum_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAnderson.ternaryWeightedSum_pos_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAnderson.ternary_anchoring_inequality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAnderson.ternary_pos_of_restricted_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAnderson.mirror_mod_twelve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAnderson.mirror_gap_dvd_twelve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAnderson.anchor3_mod_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAnderson.shifted_ternary_exactly_one_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAnderson.shifted_ternary_iff_goldbach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAnderson.exceptionalUpTo_subset_of_cofinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAnderson.exceptionalCard_le_of_cofinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAnderson.exceptionalSetFinite_iff_eventuallyAlways' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAnderson.exceptionalDensityZero_of_eventuallyAlways' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAnderson.exceptionalDensityZero_of_countBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAnderson.exceptionalCard_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAnderson.transferPrinciple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAnderson.transferPrinciple_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAnderson.transferPrinciple_boundedMultiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAnderson.shiftedSum_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAnderson.hub_two_never_contributes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAnderson.hub_local_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAnderson.hubCountIn_le_primePi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAnderson.exists_pos_of_finset_sum_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAnderson.finset_sum_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAnderson.finite_and_tail_cover_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAnderson.SingularAlgebra.dirichlet_bias_local_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAnderson.SingularAlgebra.C2_times_G_eq_C4_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAnderson.SingularAlgebra.one_sub_rminus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAnderson.SingularAlgebra.rminus_closed_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAnderson.SingularAlgebra.N_eq_d_plus_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAnderson.SingularAlgebra.N_ge_half_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAnderson.SingularAlgebra.A_local_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+1
+1
+2
+3
+2
+4
+8
+12
+16
+6
+6
+1
+10
+0
+7
+7
+25
+2
+3
+4
+5
+1
+2
+46
+58
+333
+186
+6
+{3, 5, 13, 37, 61, 73}
+'StechkinUniversal.quartic_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StechkinUniversal.stechkin_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+40
+[202604059913, 202605003503, 202607207709]
+[(202603071706, 202605003502)]
+39
+[202603071706, 202603071710, 202604059908, 202604059909, 202604059910, 202604059911, 202604059912, 202604059914,
+  202604059915, 202607207706, 202607207707, 202607207708, 202607207710, 202610043701, 202610043702]
+[("1.6812", [202603071706, 202605003501, 202605003502]),
+  ("1.6820", [202603071706, 202604059915, 202605003501, 202605003502]),
+  ("5.130", [202603071706, 202603071707, 202604059904, 202604059905, 202605003502, 202605073501, 202605175301]),
+  ("5.243", [202603071707, 202604059915, 202607207702]), ("4.4044", [202607207701, 202607207702]),
+  ("4.40 (kappa)", [202603071706, 202603071707, 202604059904, 202604059905, 202605003501, 202605003502, 202605175301]),
+  ("2.1021", [202605175301]),
+  ("9.34947", [202603071708, 202603071709, 202603071710, 202604059906, 202604059907, 202604059908, 202604059910, 202607207704, 202607207705]),
+  ("43/42", [202604059914, 202604059915]), ("169/168", [202604059914, 202604059915])]
+'CorpusAudit.n_expected' does not depend on any axioms
+'CorpusAudit.n_entries' does not depend on any axioms
+'CorpusAudit.n_unique' does not depend on any axioms
+'CorpusAudit.missing_eq' does not depend on any axioms
+'CorpusAudit.dup_eq' does not depend on any axioms
+'CorpusAudit.dates_monotone' does not depend on any axioms
+'CorpusAudit.corpus_not_complete' does not depend on any axioms
+'CorpusAudit.exact_0035v1_chain_3701x0_4546' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CorpusAudit.mismatch_0035v1_chain_3701x0_4546' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CorpusAudit.exact_0035v2_chain_3701x5_130' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CorpusAudit.mismatch_0035v2_chain_3701x5_130' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CorpusAudit.exact_0599v15_3701x5_243' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CorpusAudit.matches_0599v15_3701x5_243' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CorpusAudit.exact_2077v1_chain_19_4223' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CorpusAudit.matches_2077v1_chain_19_4223' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CorpusAudit.exact_1753v1_3_001x2_098' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CorpusAudit.mismatch_1753v1_3_001x2_098' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CorpusAudit.exact_1753v1_Holder_2_002x1_05' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CorpusAudit.matches_1753v1_Holder_2_002x1_05' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CorpusAudit.exact_0717v8_minor_arc_9x1_03883' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CorpusAudit.matches_0717v8_minor_arc_9x1_03883' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CorpusAudit.exact_kappa_4_004x1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CorpusAudit.matches_kappa_4_004x1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CorpusAudit.chain_0035v2_le_19_01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CorpusAudit.kappa_4_40_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CorpusAudit.holder_strict_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CorpusAudit.minor_arc_9_2_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+"4.37.1"
+true
+true
+true
+910 / 909
+'SupportCert.lamb_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SupportCert.lamb_succ_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SupportCert.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SupportCert.tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SupportCert.PP10_100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SupportCert.PP7_100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SupportCert.PP5_100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SupportCert.PP3_100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SupportCert.Lam_products' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SupportCert.lamb_table_corrections' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SupportCert.T11_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SupportCert.T11_lt_lamb7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SupportCert.fail_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SupportCert.fail_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SupportCert.fail_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SupportCert.eight_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SupportCert.kakeya_11_to_97' depends on axioms: [propext, Classical.choice, Quot.sound]
